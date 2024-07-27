@@ -24,7 +24,14 @@ In order to utilise this script, it is necessary to first create a local user in
 ![image](https://github.com/user-attachments/assets/4ff0551d-a2b6-41ca-90d4-1f0c6eb1c1f4)
 
 14. You are now ready to run the script.  The script will prompt you for any details required. When the date picker calendar appears, select the start date for your report and click ok.  Then select the end date for your report and click ok.
-15.  
+15. By default, the script will output all data to `document_history.csv`, in addition to creating two more files, `document_history.log` and `document_history.cfg` - these values can be changed by editing the script, they appear towards the top of the script
+16. You only need to enter your domain, api key, username and password once.  They will be stored within the document_history.cfg file for subsequent runs of the script
+
+## Security information
+
+* This script will store the password and the API key provided in the .cfg file - it uses Powershell's ConvertTo-SecureString cmdlet to enhance security.
+* As this API access is 'on demand', there should be no concern with enabling 'allow untrusted endpoints' in the api key settings.  A proper token-based user authentication is still required, in addition to having the api key in the first place.  The user in use should be limited to 'ViewReport' access, which only allows read access to reporting data
+
 
 
 
