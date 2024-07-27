@@ -27,6 +27,10 @@ In order to utilise this script, it is necessary to first create a local user in
 15. By default, the script will output all data to `document_history.csv`, in addition to creating two more files, `document_history.log` and `document_history.cfg` - these values can be changed by editing the script, they appear towards the top of the script
 16. You only need to enter your domain, api key, username and password once.  They will be stored within the document_history.cfg file for subsequent runs of the script
 
+## Changing script configuration
+
+The values for domain and username can be edited directly in the configuration file.  Alternatively, delete the configuration file and the script will prompt you for the values once more.
+
 ## Security information
 
 * This script will store the password and the API key provided in the .cfg file - it uses Powershell's ConvertTo-SecureString cmdlet to enhance security.
