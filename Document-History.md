@@ -31,7 +31,7 @@ In order to utilise this script, it is necessary to first create a local user in
 
 * This script will store the password and the API key provided in the .cfg file - it uses Powershell's ConvertTo-SecureString cmdlet to enhance security.
 * As this API access is 'on demand', there should be no concern with enabling 'allow untrusted endpoints' in the api key settings.  A proper token-based user authentication is still required, in addition to having the api key in the first place.  The user in use should be limited to 'ViewReport' access, which only allows read access to reporting data
-
+* This script is not signed, thus you may need to leverage the Set-ExecutionPolicy cmdlet in Powershell to enable running of this script.  You can examine all of the contents of the script if you have any concerns
 
 
 
