@@ -6,7 +6,7 @@ In order to utilise this script, it is necessary to first create a local user in
 2. Select 'Roles' and click on 'Add'
 3. Name the Role (i.e. 'Reporting') and add the 'ViewReport' permission by selecting it in the left menu and clicking the right arrow.  We recommend only adding this permission so that this user does not have access to any other element of SafeQ Cloud.  An example is in the below screenshot.
 
-![image](https://github.com/user-attachments/assets/376faf26-e118-440d-9227-d93df54d780f)
+![image](https://github.com/user-attachments/assets/7a0bbc95-cfd9-418f-b794-b8afff88f4cf)
 
 4. Select 'Users', ensure 'Local provider' is selected in the dropdown at the top and click 'add' to add a new user
 5. Enter a username and password.  We suggest 'reporting' for the username and ensuring a complex password is used.  Keep the password handy as you'll need to enter this when using the script
